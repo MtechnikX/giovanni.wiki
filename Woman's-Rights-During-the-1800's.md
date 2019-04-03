@@ -1,0 +1,1 @@
+Women were second-class citizens and were expected to restrict their sphere of interests to their home and family. After marriage, all most to non, did not have any rights to their own properties, keep their own wages or even sign a contract.
